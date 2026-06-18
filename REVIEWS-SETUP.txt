@@ -1,0 +1,20 @@
+ACREAGE SEPTIC V14 — LIVE GOOGLE REVIEWS SETUP
+
+What is fixed
+- Province pages link to real town pages in the full extracted website.
+- The portable preview supports province -> cluster and province -> town navigation inside one HTML file.
+- All visible images in the portable preview are embedded, so no logo or service icon files are missing.
+- Every grouped service-area page has a review section.
+
+How live reviews work
+1. In Google Cloud, enable Places API (New).
+2. Create a server-side API key and restrict it to Places API (New).
+3. In Vercel, add an environment variable named GOOGLE_MAPS_API_KEY.
+4. Redeploy the project.
+
+The endpoint searches by the exact Canadian phone number assigned to each cluster. It only returns reviews when the Google listing phone matches the cluster phone. This prevents reviews from the wrong company appearing.
+
+Local testing
+- Open AcreageSeptic-v14-Portable-Preview.html to test province, cluster and town navigation without running a server.
+- Live Google reviews require the deployed Vercel endpoint and will not load from file://.
+- For the complete multi-page site, extract the ZIP and run PREVIEW-WINDOWS.bat.

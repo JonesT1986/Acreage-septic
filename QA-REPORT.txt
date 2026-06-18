@@ -1,0 +1,11 @@
+ACREAGESEPTIC V16 QA REPORT
+
+html_files: 2443
+http_200_paths: 188
+jsonld_blocks: 2643
+local_refs: 48580
+portable_browser_cases: 5
+portable_clusters: 271
+portable_towns: 1742
+sitemap_urls: 2441
+errors: 0

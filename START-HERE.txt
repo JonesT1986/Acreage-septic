@@ -1,0 +1,3 @@
+Double-click PREVIEW-WINDOWS.bat to preview this website.
+Stop the preview with Ctrl+C.
+Deploy this folder to the existing acreage-septic Vercel project.

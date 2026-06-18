@@ -1,0 +1,46 @@
+{
+  "total_town_pages": 1762,
+  "province_counts": {
+    "saskatchewan": 393,
+    "alberta": 209,
+    "manitoba": 129,
+    "ontario": 293,
+    "british-columbia": 149,
+    "new-brunswick": 78,
+    "quebec": 299,
+    "nova-scotia": 84,
+    "prince-edward-island": 21,
+    "newfoundland-labrador": 107
+  },
+  "v9_town_pages": 1643,
+  "v9_missing_towns": [],
+  "province_orphans": {
+    "saskatchewan": [],
+    "alberta": [],
+    "manitoba": [],
+    "ontario": [],
+    "british-columbia": [],
+    "new-brunswick": [],
+    "quebec": [],
+    "nova-scotia": [],
+    "prince-edward-island": [],
+    "newfoundland-labrador": []
+  },
+  "cluster_orphans": [],
+  "duplicate_cluster_assignments": {},
+  "checked_local_references": 50637,
+  "missing_local_references": [],
+  "jsonld_blocks_checked": 46,
+  "jsonld_errors": [],
+  "portable_unique_towns": 1762,
+  "portable_missing_towns": [],
+  "root_index_bytes": 25734,
+  "root_index_is_static": true,
+  "sitemap_urls": 2442,
+  "stale_claim_pages": {
+    "we pump, inspect and repair": [],
+    "done this week": [],
+    "get on this week": [],
+    "priced on the phone": []
+  }
+}

@@ -1,0 +1,23 @@
+ACREAGESEPTIC V16 BUILD REPORT
+
+New community pages: 119
+Clusters expanded: 59
+Total province-page community links after expansion: 1742
+Reserves and Indigenous communities: not added in this round.
+Coverage wording: every new page tells visitors to confirm operator service and travel by phone.
+Portable preview: updated with new province, town and cluster button mappings.
+Sitemap: regenerated from every index.html page.
+
+QA results:
+- 2,443 HTML files inspected
+- 48,580 local links, image paths and script references inspected
+- 2,643 JSON-LD blocks parsed
+- 188 expanded province, town and cluster URLs returned HTTP 200 in local testing
+- 5 portable province-town-cluster navigation flows clicked in Chromium
+- 0 QA errors
+
+V20 TOWN SEARCH UPDATE
+- Added site-wide town search to 2,443 HTML pages.
+- Search index contains 1,762 Canadian town pages.
+- Search supports town names, province names, province abbreviations, accented and unaccented input.
+- Added assets/town-search.css, assets/town-search-data.js and assets/town-search.js.

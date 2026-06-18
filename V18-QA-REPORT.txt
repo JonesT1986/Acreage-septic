@@ -1,0 +1,21 @@
+ACREAGESEPTIC V18 EASTERN PAGE QA
+
+Pages rebuilt: 966
+- New Brunswick main pages: 78
+- New Brunswick French pages: 78
+- Quebec French main pages: 299
+- Quebec English pages: 299
+- Prince Edward Island main pages: 21
+- Nova Scotia main pages: 84
+- Newfoundland and Labrador main pages: 107
+
+Checks completed
+- Every rebuilt page contains the full hero, services, booking steps, service area, reviews, FAQ, and call-to-action sections.
+- Every rebuilt page contains the full AcreageSeptic logo.
+- Every rebuilt page contains four service icons.
+- Every rebuilt page retains a telephone link.
+- Every rebuilt page retains a canonical URL.
+- All 20,506 local links, stylesheets, images, scripts, and favicon references checked from rebuilt pages exist.
+- Representative pages from all five affected provinces returned HTTP 200 through a local web server.
+- Shared stylesheet: assets/town-full.css
+- Validation errors found: 0

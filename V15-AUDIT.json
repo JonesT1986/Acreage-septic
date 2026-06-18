@@ -1,0 +1,25 @@
+{
+  "html_files": 2315,
+  "local_references_checked": 42971,
+  "missing_local_references": 0,
+  "portable_town_buttons": 1623,
+  "portable_cluster_buttons": 271,
+  "missing_town_files": 0,
+  "missing_cluster_files": 0,
+  "png_assets_checked": 35,
+  "invalid_png_assets": 0,
+  "fabricated_sample_testimonials_remaining": 0,
+  "internal_sales_copy_remaining": 0,
+  "unverified_same_week_claims_remaining": 0,
+  "fixed_300_to_500_price_claims_remaining": 0,
+  "file_preview_interaction_test": {
+    "province_opened": true,
+    "town_opened": true,
+    "town_back_to_province": true,
+    "province_back_to_all_provinces": true,
+    "visible_images_checked": 14,
+    "failed_visible_images": 0,
+    "javascript_errors": 0
+  },
+  "review_match_rule": "The included endpoint rejects Google listing results unless the listing phone matches the assigned cluster phone."
+}

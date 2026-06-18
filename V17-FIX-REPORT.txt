@@ -1,0 +1,39 @@
+ACREAGESEPTIC V17 FIX REPORT
+
+Confirmed problems in V16
+- The complete build used the 4.7 MB portable preview as the deployed root index.html.
+- 20 Ontario community pages existed but were not listed on the Ontario page, assigned on cluster pages, or included in the portable preview.
+- Those 20 pages retained old unverified service and timing claims.
+
+V17 fixes
+- Restored a normal static homepage.
+- Kept the portable preview as a separate file.
+- Added all 20 omitted Ontario communities to Huntsville or Parry Sound clusters based on the phone number already on each page.
+- Updated those town pages with cautious wording and full cluster navigation.
+- Added a searchable all-communities page.
+- Corrected all homepage and province counts.
+- Regenerated sitemap.xml.
+
+Counts
+- Saskatchewan: 393
+- Alberta: 209
+- Manitoba: 129
+- Ontario: 293
+- British Columbia: 149
+- New Brunswick: 78
+- Québec: 299
+- Nova Scotia: 84
+- Prince Edward Island: 21
+- Newfoundland & Labrador: 107
+- Total: 1,762
+
+QA
+- Original V9 towns preserved: 1643 of 1643
+- Province orphans: 0
+- Cluster orphans: 0
+- Duplicate cluster assignments: 0
+- Missing local links/assets: 0 of 50,637 checked
+- JSON-LD errors: 0 of 46 checked
+- Portable preview towns: 1,762
+- Root index size: 25,734 bytes
+- Stale unverified-claim pages: 0

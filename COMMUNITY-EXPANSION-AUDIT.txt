@@ -1,0 +1,171 @@
+ACREAGESEPTIC V16 COMMUNITY EXPANSION AUDIT
+
+Scope: non-reserve communities only. New pages use cautious referral wording and require callers to confirm operator travel and services.
+Primary comparison source: Statistics Canada census-subdivision place list used by the canadian-city-timezones data generator. Coordinate support: GeoNames populated-place data.
+
+New community pages added: 119
+Existing clusters expanded: 59
+
+Alberta: 18
+  - Airdrie -> alberta-olds-and-area; source straight-line distance 46.7 km
+  - Beaumont -> alberta-calmar-and-area; source straight-line distance 24.1 km
+  - Brooks -> alberta-oyen-and-area; source straight-line distance 93.1 km
+  - Calgary -> alberta-okotoks-and-area; source straight-line distance 45.2 km
+  - Camrose -> alberta-calmar-and-area; source straight-line distance 57.0 km
+  - Chestermere -> alberta-okotoks-and-area; source straight-line distance 42.6 km
+  - Cold Lake -> alberta-bonnyville-and-area; source straight-line distance 69.1 km
+  - Edmonton -> alberta-morinville-and-area; source straight-line distance 26.1 km
+  - Fort Saskatchewan -> alberta-morinville-and-area; source straight-line distance 30.5 km
+  - Hythe -> alberta-grande-prairie-and-area; source straight-line distance 37.6 km
+  - Lacombe -> alberta-sylvan-lake-and-area; source straight-line distance 20.4 km
+  - Leduc -> alberta-calmar-and-area; source straight-line distance 11.4 km
+  - Lethbridge -> alberta-coaldale-and-area; source straight-line distance 16.7 km
+  - Lloydminster -> alberta-wainwright-and-area; source straight-line distance 63.7 km
+  - Red Deer -> alberta-sylvan-lake-and-area; source straight-line distance 19.1 km
+  - Spruce Grove -> alberta-morinville-and-area; source straight-line distance 29.4 km
+  - St. Albert -> alberta-morinville-and-area; source straight-line distance 13.5 km
+  - Wetaskiwin -> alberta-calmar-and-area; source straight-line distance 30.1 km
+
+British Columbia: 22
+  - Abbotsford -> british-columbia-hope-and-area; source straight-line distance 56.1 km
+  - Anmore -> british-columbia-squamish-and-area; source straight-line distance 60.5 km
+  - Belcarra -> british-columbia-squamish-and-area; source straight-line distance 58.1 km
+  - Burnaby -> british-columbia-squamish-and-area; source straight-line distance 62.8 km
+  - Campbell River -> british-columbia-courtenay-and-area; source straight-line distance 43.5 km
+  - Chilliwack -> british-columbia-hope-and-area; source straight-line distance 31.4 km
+  - Coquitlam -> british-columbia-squamish-and-area; source straight-line distance 66.1 km
+  - Kamloops -> british-columbia-merritt-and-area; source straight-line distance 65.4 km
+  - Kelowna -> british-columbia-summerland-and-area; source straight-line distance 27.3 km
+  - Langford -> british-columbia-oak-bay-and-area; source straight-line distance 17.0 km
+  - Lions Bay -> british-columbia-squamish-and-area; source straight-line distance 38.8 km
+  - Maple Ridge -> british-columbia-hope-and-area; source straight-line distance 73.0 km
+  - Nanaimo -> british-columbia-lantzville-and-area; source straight-line distance 13.2 km
+  - New Westminster -> british-columbia-squamish-and-area; source straight-line distance 70.1 km
+  - North Vancouver -> british-columbia-squamish-and-area; source straight-line distance 55.2 km
+  - Penticton -> british-columbia-summerland-and-area; source straight-line distance 24.3 km
+  - Pitt Meadows -> british-columbia-hope-and-area; source straight-line distance 75.6 km
+  - Port Coquitlam -> british-columbia-squamish-and-area; source straight-line distance 68.3 km
+  - Port Moody -> british-columbia-squamish-and-area; source straight-line distance 64.9 km
+  - Vancouver -> british-columbia-squamish-and-area; source straight-line distance 61.9 km
+  - Vernon -> british-columbia-lake-country-and-area; source straight-line distance 13.9 km
+  - Victoria -> british-columbia-oak-bay-and-area; source straight-line distance 18.0 km
+
+Manitoba: 6
+  - Brandon -> manitoba-cornwallis-and-area; source straight-line distance 6.7 km
+  - Morden -> manitoba-stanley-and-area; source straight-line distance 26.3 km
+  - Selkirk -> manitoba-st-andrews-and-area; source straight-line distance 26.9 km
+  - Steinbach -> manitoba-hanover-and-area; source straight-line distance 14.8 km
+  - Winkler -> manitoba-stanley-and-area; source straight-line distance 17.7 km
+  - Winnipeg -> manitoba-st-andrews-and-area; source straight-line distance 13.1 km
+
+New Brunswick: 6
+  - Bas-Caraquet -> new-brunswick-acadian-peninsula-and-area; source straight-line distance 10.1 km
+  - Fredericton -> new-brunswick-oromocto-and-fredericton-rural; source straight-line distance 11.0 km
+  - Maisonnette -> new-brunswick-acadian-peninsula-and-area; source straight-line distance 19.2 km
+  - McAdam -> new-brunswick-st-stephen-and-charlotte-county; source straight-line distance 45.8 km
+  - Saint Andrews -> new-brunswick-st-stephen-and-charlotte-county; source straight-line distance 22.4 km
+  - Saint John -> new-brunswick-saint-john-area; source straight-line distance 12.2 km
+
+Newfoundland and Labrador: 7
+  - Appleton -> newfoundland-labrador-gander-and-the-kittiwake-coast
+  - Glenwood -> newfoundland-labrador-gander-and-the-kittiwake-coast
+  - Harbour Main-Chapel's Cove-Lakeview -> newfoundland-labrador-conception-bay-north
+  - Mount Pearl -> newfoundland-labrador-st-john-s-and-the-avalon
+  - New-Wes-Valley -> newfoundland-labrador-gander-and-the-kittiwake-coast
+  - St. Lunaire-Griquet -> newfoundland-labrador-deer-lake-and-the-northern-peninsula
+  - Trinity Bay North -> newfoundland-labrador-clarenville-and-bonavista
+
+Nova Scotia: 2
+  - Shelburne -> nova-scotia-yarmouth-and-argyle; source straight-line distance 64.0 km
+  - Windsor -> nova-scotia-annapolis-valley-east-and-area; source straight-line distance 32.8 km
+
+Ontario: 40
+  - Ajax -> ontario-cobourg-and-area; source straight-line distance 59.6 km
+  - Aurora -> ontario-innisfil-and-area; source straight-line distance 27.9 km
+  - Barrie -> ontario-innisfil-and-area; source straight-line distance 19.4 km
+  - Belleville -> ontario-quinte-west-and-area; source straight-line distance 12.3 km
+  - Brampton -> ontario-orangeville-and-area; source straight-line distance 33.3 km
+  - Brantford -> ontario-brant-and-area; source straight-line distance 33.3 km
+  - Burlington -> ontario-grimsby-and-area; source straight-line distance 46.4 km
+  - Caledon -> ontario-orangeville-and-area; source straight-line distance 14.1 km
+  - Cambridge -> ontario-brant-and-area; source straight-line distance 28.8 km
+  - Guelph -> ontario-orangeville-and-area; source straight-line distance 30.0 km
+  - Halton Hills -> ontario-orangeville-and-area; source straight-line distance 25.1 km
+  - Hamilton -> ontario-grimsby-and-area; source straight-line distance 41.0 km
+  - Kingston -> ontario-sharbot-lake-and-area; source straight-line distance 62.7 km
+  - Kitchener -> ontario-brant-and-area; source straight-line distance 21.4 km
+  - LaSalle -> ontario-leamington-and-area; source straight-line distance 22.0 km
+  - London -> ontario-aylmer-and-area; source straight-line distance 30.9 km
+  - Markham -> ontario-innisfil-and-area; source straight-line distance 48.5 km
+  - Milton -> ontario-orangeville-and-area; source straight-line distance 38.3 km
+  - Mississauga -> ontario-orangeville-and-area; source straight-line distance 46.5 km
+  - Newmarket -> ontario-innisfil-and-area; source straight-line distance 22.8 km
+  - Niagara Falls -> ontario-fort-erie-and-area; source straight-line distance 22.3 km
+  - Norfolk County -> ontario-aylmer-and-area; source straight-line distance 46.4 km
+  - Oakville -> ontario-grimsby-and-area; source straight-line distance 42.1 km
+  - Oshawa -> ontario-cobourg-and-area; source straight-line distance 43.9 km
+  - Ottawa -> ontario-carleton-place-and-area; source straight-line distance 36.3 km
+  - Peterborough -> ontario-cobourg-and-area; source straight-line distance 28.7 km
+  - Pickering -> ontario-innisfil-and-area; source straight-line distance 52.3 km
+  - Richmond Hill -> ontario-innisfil-and-area; source straight-line distance 42.2 km
+  - Sarnia -> ontario-corunna-and-area; source straight-line distance 26.1 km
+  - St. Catharines -> ontario-grimsby-and-area; source straight-line distance 9.9 km
+  - St. Thomas -> ontario-aylmer-and-area; source straight-line distance 19.0 km
+  - Toronto -> ontario-innisfil-and-area; source straight-line distance 60.7 km
+  - Uxbridge -> ontario-innisfil-and-area; source straight-line distance 40.9 km
+  - Vaughan -> ontario-innisfil-and-area; source straight-line distance 44.9 km
+  - Waterloo -> ontario-brant-and-area; source straight-line distance 25.4 km
+  - Welland -> ontario-fort-erie-and-area; source straight-line distance 16.4 km
+  - Whitby -> ontario-cobourg-and-area; source straight-line distance 50.8 km
+  - Whitchurch-Stouffville -> ontario-innisfil-and-area; source straight-line distance 34.2 km
+  - Windsor -> ontario-leamington-and-area; source straight-line distance 22.9 km
+  - Woodstock -> ontario-brant-and-area; source straight-line distance 16.4 km
+
+Prince Edward Island: 1
+  - Charlottetown -> prince-edward-island-queens-and-area; source straight-line distance 2.3 km
+
+Québec: 2
+  - Hemmingford -> quebec-haut-saint-laurent-and-area; source straight-line distance 37.0 km
+  - Tadoussac -> quebec-manicouagan-and-area; source straight-line distance 41.0 km
+
+Saskatchewan: 15
+  - Estevan -> saskatchewan-bienfait-and-area; source straight-line distance 64.8 km
+  - Humboldt -> saskatchewan-st-brieux-and-area; source straight-line distance 49.9 km
+  - Martensville -> saskatchewan-dalmeny-and-area; source straight-line distance 23.8 km
+  - Meadow Lake -> saskatchewan-st-walburg-and-area; source straight-line distance 74.9 km
+  - Melfort -> saskatchewan-tisdale-and-area; source straight-line distance 38.1 km
+  - Melville -> saskatchewan-yorkton-and-area; source straight-line distance 61.6 km
+  - Moose Jaw -> saskatchewan-caronport-and-area; source straight-line distance 20.8 km
+  - North Battleford -> saskatchewan-battleford-and-area; source straight-line distance 78.0 km
+  - Regina -> saskatchewan-white-city-and-area; source straight-line distance 11.9 km
+  - Regina Beach -> saskatchewan-white-city-and-area; source straight-line distance 47.0 km
+  - Saskatoon -> saskatchewan-dalmeny-and-area; source straight-line distance 40.5 km
+  - Southey -> saskatchewan-white-city-and-area; source straight-line distance 46.9 km
+  - Swift Current -> saskatchewan-gull-lake-and-area; source straight-line distance 52.7 km
+  - Warman -> saskatchewan-dalmeny-and-area; source straight-line distance 21.4 km
+  - Weyburn -> saskatchewan-radville-and-area; source straight-line distance 97.2 km
+
+HELD OR ALREADY COVERED
+  - Alberta: Black Diamond - Already represented by the current Diamond Valley page after the 2023 amalgamation.
+  - British Columbia: Daajing Giids - Already exists in the site.
+  - British Columbia: Langley - No clean existing cluster assignment within a conservative travel range.
+  - British Columbia: Richmond - No clean existing cluster assignment within a conservative travel range.
+  - British Columbia: Surrey - No clean existing cluster assignment within a conservative travel range.
+  - British Columbia: White Rock - No clean existing cluster assignment within a conservative travel range.
+  - Manitoba: Churchill - Held because the nearest current cluster is more than 700 km away and road access is not practical for this cluster model.
+  - Manitoba: Flin Flon - Held because the nearest current cluster is more than 100 km away.
+  - Manitoba: Gillam - Held because the nearest current cluster is more than 500 km away.
+  - Manitoba: Snow Lake - Held because the nearest current cluster is more than 100 km away.
+  - Manitoba: Thompson - Held because the nearest current cluster is more than 300 km away.
+  - Newfoundland and Labrador: Harbour Breton - Held because no current cluster offers a conservative road-service assignment.
+  - Newfoundland and Labrador: Hopedale - Excluded from this round under the request to leave out reserves and Indigenous communities.
+  - Newfoundland and Labrador: Nain - Excluded from this round under the request to leave out reserves and Indigenous communities.
+  - Newfoundland and Labrador: Wabana - Held because access requires ferry travel and operator coverage is unconfirmed.
+  - Ontario: Moosonee - Held because it has no practical road-based assignment to the current cluster network.
+  - Ontario: Prince Edward - Already exists in the site.
+  - Ontario: Strathroy - Already exists in the site.
+  - Ontario: Watford - Already exists in the site.
+  - Saskatchewan: Creighton - Held because the nearest current cluster is more than 200 km away.
+  - Saskatchewan: La Ronge - Held because the nearest current cluster is more than 200 km away.
+
+A larger unmatched source list remains held for manual name, status, road-access and duplicate review. It was not auto-published.

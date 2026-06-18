@@ -1,0 +1,30 @@
+AcreageSeptic v15 truthful/tested build
+
+HTML pages: 2,315
+Local links and image references checked: 42,971
+Missing local references: 0
+Portable town buttons: 1,623
+Portable cluster buttons: 271
+Missing town files: 0
+Missing cluster files: 0
+PNG assets checked: 35
+Invalid PNG assets: 0
+Fabricated sample testimonials remaining: 0
+Internal contractor-sales copy remaining: 0
+Unverified same-week claims remaining: 0
+Fixed $300-$500 price claims remaining: 0
+
+Interaction test passed:
+- Open Saskatchewan
+- Open Moosomin
+- Return to Saskatchewan
+- Return to the full province list
+- 14 visible preview images loaded
+- 0 failed visible images
+- 0 JavaScript errors
+
+Service wording:
+Pumping, inspections, repairs and installations are now shown as services to confirm by phone. The operator spreadsheet does not yet verify these services for every company.
+
+Reviews:
+The included review endpoint searches using the cluster phone and rejects a Google listing if the phone does not match.

@@ -1,0 +1,15 @@
+ACREAGESEPTIC V15
+
+Open index.html first.
+
+The homepage includes a self-contained local preview. Province, town, cluster and back buttons work without relying on separate folders during local testing.
+
+For Vercel deployment, upload the entire extracted acreageseptic-v15-truthful-tested folder.
+
+SERVICE WORDING
+The operator call sheet does not verify pumping, inspections, repairs and installations for every company. These items now appear as services to confirm, not guaranteed services.
+
+Use Q2, Q3 and Q4 in the operator call sheet to record verified services. The next site update should show only the services confirmed for each cluster.
+
+REVIEWS
+The review endpoint searches by the assigned cluster phone number and rejects listings whose phone does not match. Add GOOGLE_MAPS_API_KEY in Vercel to load live reviews.

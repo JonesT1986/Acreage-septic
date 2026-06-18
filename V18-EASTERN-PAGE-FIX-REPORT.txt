@@ -1,0 +1,21 @@
+ACREAGESEPTIC EASTERN PAGE TEMPLATE FIX
+
+Problem found
+- New Brunswick, Quebec, Prince Edward Island, Nova Scotia, and Newfoundland and Labrador town pages used an older compact template.
+- Western and central provinces used the complete multi-section layout.
+- The Google API and phone records were not the cause.
+
+Fix applied
+- Rebuilt every affected main town page with the complete responsive layout.
+- Rebuilt New Brunswick French pages and Quebec English pages.
+- Restored service icons, full header logo, call panel, service cards, booking steps, cluster links, rating link, FAQs, and final call section.
+- Preserved phone numbers, canonical URLs, hreflang links, cluster assignments, local tracking, and province navigation.
+- Added shared assets/town-full.css.
+
+Changed page counts
+- New Brunswick: 156 pages
+- Quebec: 598 pages
+- Prince Edward Island: 21 pages
+- Nova Scotia: 84 pages
+- Newfoundland and Labrador: 107 pages
+- Total rebuilt: 966 pages

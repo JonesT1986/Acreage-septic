@@ -1,0 +1,3 @@
+Vercel domain setting required once:
+Set www.acreageseptic.ca as the primary domain and redirect acreageseptic.ca to www.acreageseptic.ca.
+The included vercel.json redirects /index.html and /index.htm to /.

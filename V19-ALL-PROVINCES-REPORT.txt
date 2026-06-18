@@ -1,0 +1,9 @@
+AcreageSeptic v19 all-provinces visual upgrade
+Rebuilt town pages: 1173
+Alberta: 209
+British Columbia: 149
+Manitoba: 129
+Ontario: 293
+Saskatchewan: 393
+Pages without a recorded rating string: 0
+Template: Quebec-style full town page using assets/town-full.css
