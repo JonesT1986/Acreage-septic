@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.acreageseptic.ca/sitemap.xml
 
-# deploy trigger: fix image filenames
+Sitemap: https://acreageseptic.ca/sitemap.xml
