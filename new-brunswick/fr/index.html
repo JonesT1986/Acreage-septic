@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html lang="fr-CA"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Service de fosses septiques au Nouveau-Brunswick | AcreageSeptic</title><meta content="Vidange, inspection et réparation de fosses septiques partout au Nouveau-Brunswick. Trouvez votre région et appelez." name="description"/>
+<link href="https://www.acreageseptic.ca/new-brunswick/fr/" rel="canonical"/>
+<link href="https://www.acreageseptic.ca/new-brunswick/" hreflang="en-CA" rel="alternate"/>
+<link href="https://www.acreageseptic.ca/new-brunswick/fr/" hreflang="fr-CA" rel="alternate"/>
+<link href="https://www.acreageseptic.ca/new-brunswick/" hreflang="x-default" rel="alternate"/><style>
+  :root{
+    --pine:#234434; --pine-deep:#18301f;
+    --field:#F4F2EA; --panel:#FFFFFF;
+    --amber:#EFA929; --amber-dark:#5A3E07;
+    --soil:#33312B; --soil-soft:#6B675C;
+    --tint:#E5ECE3; --line:#DCD8CC;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+  body{font-family:system-ui,'Segoe UI',Roboto,Arial,sans-serif;color:var(--soil);background:var(--field);line-height:1.55;font-size:17px}
+  h1,h2,h3,.disp{font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;color:var(--pine)}
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .topbar{background:var(--pine-deep);color:#fff;font-size:14px;padding:7px 0}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .topbar b{color:var(--amber)}
+
+  header{background:var(--pine);color:#fff;padding:14px 0;position:relative}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .logo{font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-weight:700;font-size:26px;text-transform:uppercase;letter-spacing:.04em;color:#fff;text-decoration:none;line-height:1}
+  .logo span{color:var(--amber)}
+  .logo small{display:block;font-size:11px;letter-spacing:.22em;color:#BFD3C2;font-weight:600}
+  .head-call{text-align:right;text-decoration:none;color:#fff}
+  .head-call small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#BFD3C2}
+  .head-call b{font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-size:24px;letter-spacing:.03em;color:var(--amber)}
+
+  /* hazard stripe — signature device, used twice only */
+  .stripe{height:8px;background:repeating-linear-gradient(135deg,var(--amber) 0 14px,var(--pine-deep) 14px 28px)}
+
+  /* hero */
+  .hero{padding:44px 0 36px;background:
+    linear-gradient(180deg,rgba(244,242,234,0) 60%,var(--field) 100%),
+    radial-gradient(1100px 420px at 85% -10%, #DCE6DA 0%, rgba(220,230,218,0) 60%), var(--field)}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:36px;align-items:center}
+  .crumb{font-size:13px;color:var(--soil-soft);margin-bottom:14px}
+  .crumb a{text-decoration:none}
+  h1{font-size:clamp(38px,6vw,58px);font-weight:700;margin-bottom:14px}
+  h1 em{font-style:normal;color:#7A5A14;border-bottom:5px solid var(--amber)}
+  .lede{font-size:19px;max-width:46ch;margin-bottom:22px;color:#44423A}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14.5px;font-weight:600;color:var(--pine)}
+  .trust li{list-style:none;display:flex;align-items:center;gap:7px}
+  .tick{width:18px;height:18px;border-radius:50%;background:var(--pine);color:var(--amber);display:inline-flex;align-items:center;justify-content:center;font-size:11px;flex:none}
+
+  /* truck-door call badge */
+  .badge{background:var(--panel);border:3px solid var(--pine);border-radius:14px;box-shadow:0 10px 0 -4px rgba(35,68,52,.18);overflow:hidden;text-align:center}
+  .badge-head{background:var(--pine);color:#fff;font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:15px;padding:9px 12px}
+  .badge-body{padding:22px 18px 20px}
+  .badge-body small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--soil-soft);font-weight:600;margin-bottom:6px}
+  .badge-num{display:block;font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-weight:700;font-size:44px;letter-spacing:.02em;color:var(--pine);text-decoration:none;line-height:1}
+  .badge-num:hover{color:var(--pine-deep)}
+  .cta{display:inline-block;margin-top:16px;background:var(--amber);color:var(--amber-dark);font-weight:700;font-size:17px;text-decoration:none;padding:14px 26px;border-radius:9px;border-bottom:4px solid #C58712;transition:transform .08s ease}
+  .cta:active{transform:translateY(2px);border-bottom-width:2px}
+  .badge-note{font-size:13px;color:var(--soil-soft);margin-top:12px}
+
+  section{padding:52px 0}
+  .eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#8A6510;margin-bottom:8px}
+  h2{font-size:clamp(28px,4.4vw,38px);margin-bottom:10px}
+  .sub{color:#55524A;max-width:62ch;margin-bottom:28px}
+
+  /* services */
+  .svc{background:var(--panel)}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{background:var(--field);border:1px solid var(--line);border-radius:12px;padding:20px 18px}
+  .card h3{font-size:21px;margin:10px 0 6px;color:var(--pine)}
+  .card p{font-size:15px;color:#55524A}
+  .card .ic{font-size:26px}
+  .price{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:#7A5A14;background:#F7E8C6;padding:3px 9px;border-radius:99px}
+
+  /* steps */
+  .steps{background:var(--tint)}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px 18px}
+  .stepno{font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-weight:700;font-size:15px;letter-spacing:.1em;color:#fff;background:var(--pine);display:inline-block;padding:3px 11px;border-radius:99px;margin-bottom:10px}
+  .step h3{font-size:21px;margin-bottom:6px}
+  .step p{font-size:15px;color:#55524A}
+
+  /* area */
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--panel);border:1.5px solid var(--pine);color:var(--pine);font-weight:600;font-size:15px;padding:8px 16px;border-radius:99px;text-decoration:none}
+  .chip:hover{background:var(--pine);color:#fff}
+  .area p.note{margin-top:18px;font-size:15px;color:var(--soil-soft)}
+
+  /* reviews */
+  .rev{background:var(--panel)}
+  .quote{background:var(--field);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:10px;padding:18px;font-size:15.5px}
+  .quote b{display:block;margin-top:10px;font-size:14px;color:var(--pine)}
+  .stars{color:#D8920B;letter-spacing:2px;font-size:14px}
+
+  /* faq */
+  details{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;overflow:hidden}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;font-weight:600;font-size:16.5px;color:var(--pine)}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-size:26px;color:#8A6510;flex:none;line-height:1}
+  details[open] summary:after{content:"–"}
+  details p{padding:0 18px 16px;font-size:15.5px;color:#44423A}
+
+  /* bottom cta */
+  .bigcta{background:var(--pine);color:#fff;text-align:center}
+  .bigcta h2{color:#fff}
+  .bigcta .sub{color:#C8D8CB;margin:0 auto 22px}
+  .bigcta .badge-num{color:var(--amber);font-size:52px}
+
+  footer{background:var(--pine-deep);color:#A9BEAC;font-size:13.5px;padding:28px 0 90px}
+  footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  footer a{color:#D5E2D6}
+
+  /* sticky mobile call bar */
+  .callbar{position:fixed;bottom:0;left:0;right:0;z-index:50;display:none;background:var(--amber);border-top:3px solid var(--pine-deep);padding:12px 16px;text-align:center}
+  .callbar a{display:block;font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-stretch:condensed;font-weight:700;font-size:24px;letter-spacing:.03em;color:var(--amber-dark);text-decoration:none;text-transform:uppercase}
+
+  @media(max-width:820px){
+    .hero .wrap{grid-template-columns:1fr;gap:26px}
+    .grid4{grid-template-columns:repeat(2,1fr)}
+    .grid3{grid-template-columns:1fr}
+    .head-call{display:none}
+    .callbar{display:block}
+    section{padding:40px 0}
+  }
+  @media(max-width:480px){.grid4{grid-template-columns:1fr}}
+</style>
+<style>.langtog{float:right;font-size:.9rem;font-weight:600}.langtog a{margin-left:6px}.langtog .on{color:var(--ink);text-decoration:none;opacity:.5}.cta{display:inline-block;background:var(--accent,#1a7f5a);color:#fff;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;margin:10px 0}.svc{margin:6px 0}</style>
+<style id="v11-brand-styles">
+.brand-logo-link{display:inline-flex;align-items:center;text-decoration:none;max-width:290px}
+.brand-logo-img{display:block;width:min(270px,56vw);height:auto}
+.bar .brand-logo-link{max-width:225px}.bar .brand-logo-img{width:min(215px,62vw)}
+.province-card-badge{display:block;width:96px;height:96px;object-fit:contain;margin:0 auto 12px}
+.province-page-badge{display:block;width:126px;height:126px;object-fit:contain;float:right;margin:0 0 14px 20px}
+.service-icon-img{display:block;width:64px;height:58px;object-fit:contain;margin:0 0 8px}
+.territory-link{display:inline-block;margin:4px 0 10px;font-size:13px;font-weight:800;color:var(--pine);text-decoration:none;border-bottom:2px solid var(--amber)}
+.cluster-hub-card{margin-top:22px;padding:20px;border:2px solid var(--pine);border-radius:14px;background:linear-gradient(135deg,#fff,#eef4ee)}
+.cluster-hub-card h3{font-size:22px;margin:0 0 8px}.cluster-hub-card p{font-size:15px;margin:0 0 12px}.cluster-hub-card a{font-weight:800;color:var(--pine)}
+@media(max-width:820px){.province-page-badge{float:none;margin:0 0 14px;width:108px;height:108px}}
+</style>
+<link href="/assets/town-search.css" rel="stylesheet"/>
+<script src="/assets/town-search-data.js"></script><script defer="" src="/assets/town-search.js"></script>
+<link href="/assets/operator-verification.css" rel="stylesheet"/>
+<style id="town-search-inline-fallback">
+/* Town search */
+.site-search{background:#fff;border-bottom:1px solid #dcd8cc;position:relative;z-index:40}
+.site-search .search-wrap{max-width:980px;margin:0 auto;padding:14px 20px;position:relative}
+.site-search-form{display:flex;gap:10px;align-items:center}
+.site-search-label{font-weight:800;color:#234434;white-space:nowrap;font-size:15px}
+.site-search-input{width:100%;min-width:0;border:2px solid #234434;border-radius:9px;padding:11px 13px;font:inherit;background:#fff;color:#33312b}
+.site-search-input:focus{outline:3px solid rgba(239,169,41,.35);outline-offset:1px}
+.site-search-button{border:0;border-radius:9px;background:#efa929;color:#5a3e07;font-weight:800;padding:12px 18px;cursor:pointer;font-size:15px}
+.site-search-results{position:absolute;left:20px;right:20px;top:calc(100% - 8px);background:#fff;border:1px solid #dcd8cc;border-radius:10px;box-shadow:0 12px 28px rgba(24,48,31,.18);max-height:340px;overflow:auto;display:none}
+.site-search-results.open{display:block}
+.site-search-result{display:block;padding:11px 14px;text-decoration:none;border-bottom:1px solid #eeeae0;color:#33312b}
+.site-search-result:last-child{border-bottom:0}
+.site-search-result:hover,.site-search-result.active{background:#e5ece3}
+.site-search-result b{color:#234434}
+.site-search-result small{display:block;color:#6b675c;margin-top:1px}
+.site-search-empty{padding:14px;color:#6b675c}
+@media(max-width:640px){.site-search-form{display:grid;grid-template-columns:1fr auto}.site-search-label{grid-column:1/-1}.site-search-button{padding:12px 14px}}
+</style>
+<link rel="icon" type="image/x-icon" href="../../favicon.ico"/>
+<link rel="shortcut icon" href="../../favicon.ico"/>
+<link rel="icon" type="image/png" sizes="48x48" href="../../assets/logos/favicon-48.png"/>
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/logos/favicon-32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="../../assets/logos/favicon-16.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png"/>
+<link rel="manifest" href="../../site.webmanifest"/>
+<meta name="theme-color" content="#234434"/>
+</head><body><header class="bar"><a aria-label="Acreage Septic home" class="brand brand-logo-link" href="/"><svg aria-label="Acreage Septic.ca" class="brand-logo-img" role="img" viewbox="0 0 760 190" xmlns="http://www.w3.org/2000/svg">
+<defs><lineargradient id="asWater" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#38BDF8"></stop><stop offset="1" stop-color="#0EA5E9"></stop></lineargradient></defs>
+<g transform="translate(10 16)">
+<path d="M14 144 Q120 92 245 142" fill="none" stroke="#4D9D39" stroke-linecap="round" stroke-width="13"></path>
+<path d="M48 111 V52 Q48 39 61 39 H161 Q174 39 174 52 V111" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="8"></path>
+<path d="M104 107 V15 H137 V107" fill="none" stroke="#fff" stroke-width="8"></path>
+<ellipse cx="120.5" cy="15" fill="#091B33" rx="20" ry="7" stroke="#fff" stroke-width="7"></ellipse>
+<rect fill="#38BDF8" height="13" stroke="#091B33" stroke-width="2" width="35" x="103" y="15"></rect>
+<path d="M53 82 Q83 64 106 78 V109 H53Z" fill="url(#asWater)"></path>
+<path d="M174 66 H210 M174 89 H210 M174 112 H210" stroke="#fff" stroke-linecap="round" stroke-width="7"></path>
+<path d="M222 111 V51 M195 74 L222 35 L249 74 M200 94 L222 58 L244 94" fill="#4D9D39" stroke="#4D9D39" stroke-linejoin="round" stroke-width="6"></path>
+</g>
+<text fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="1" x="282" y="82">ACREAGE</text>
+<text fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="1" x="282" y="154">SEPTIC</text>
+<text fill="#75B83D" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="800" x="625" y="154">.CA</text>
+</svg></a><span class="langtog"><a href="/">EN</a><a class="on">FR</a></span></header>
+<section class="site-search" data-town-search=""><div class="search-wrap"><form class="site-search-form" role="search"><label class="site-search-label" for="town-search-input">Find your town</label><input aria-label="Search for a town" autocomplete="off" class="site-search-input" id="town-search-input" placeholder="Type a town or community" type="search"/><button class="site-search-button" type="submit">Search</button></form><div class="site-search-results" role="listbox"></div></div></section><main class="wrap"><nav class="crumb"><a href="/">Canada</a> › Nouveau-Brunswick</nav><h1>Service de fosses septiques au Nouveau-Brunswick</h1><p class="lede">Nous mettons les propriétaires du Nouveau-Brunswick — de la Péninsule acadienne à la vallée du fleuve Saint-Jean — en contact avec un opérateur local de confiance. Choisissez votre région et appelez.</p><style>.terr{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0;background:#fff}.terr h3{margin:0 0 8px;font-size:1.05rem}.ph{float:right;font-weight:600}.towns a{display:inline-block;margin:3px 10px 3px 0;font-size:.95rem}</style><div class="terr"><h3>Moncton et région <span class="ph"><a href="tel:+15068588870">(506) 858-8870</a></span></h3><div class="towns"><a href="../../moncton-nb/fr/index.html">Moncton</a> <a href="../../dieppe-nb/fr/index.html">Dieppe</a> <a href="../../riverview-nb/fr/index.html">Riverview</a> <a href="../../salisbury-nb/fr/index.html">Salisbury</a> <a href="../../coverdale-nb/fr/index.html">Coverdale</a></div></div>
+<div class="terr"><h3>Shediac et la côte acadienne <span class="ph"><a href="tel:+15065767948">(506) 576-7948</a></span></h3><div class="towns"><a href="../../shediac-nb/fr/index.html">Shediac</a> <a href="../../cap-pele-nb/fr/index.html">Cap-Pelé</a> <a href="../../grande-digue-nb/fr/index.html">Grande-Digue</a> <a href="../../scoudouc-nb/fr/index.html">Scoudouc</a></div></div>
+<div class="terr"><h3>Sackville et Tantramar <span class="ph"><a href="tel:+15068588870">(506) 858-8870</a></span></h3><div class="towns"><a href="../../sackville-nb/fr/index.html">Sackville</a> <a href="../../dorchester-nb/fr/index.html">Dorchester</a> <a href="../../port-elgin-nb/fr/index.html">Port Elgin</a> <a href="../../memramcook-nb/fr/index.html">Memramcook</a></div></div>
+<div class="terr"><h3>Sussex et le comté de Kings <span class="ph"><a href="tel:+15064321080">(506) 432-1080</a></span></h3><div class="towns"><a href="../../sussex-nb/fr/index.html">Sussex</a> <a href="../../hampton-nb/fr/index.html">Hampton</a> <a href="../../norton-nb/fr/index.html">Norton</a> <a href="../../petitcodiac-nb/fr/index.html">Petitcodiac</a> <a href="../../apohaqui-nb/fr/index.html">Apohaqui</a></div></div>
+<div class="terr"><h3>Région de Saint-Jean <span class="ph"><a href="tel:+15068497867">(506) 849-7867</a></span></h3><div class="towns"><a href="../../quispamsis-nb/fr/index.html">Quispamsis</a> <a href="../../rothesay-nb/fr/index.html">Rothesay</a> <a href="../../grand-bay-westfield-nb/fr/index.html">Grand Bay-Westfield</a> <a href="../../st-martins-nb/fr/index.html">St. Martins</a></div></div>
+<div class="terr"><h3>St. Stephen et le comté de Charlotte <span class="ph"><a href="tel:+15067553693">(506) 755-3693</a></span></h3><div class="towns"><a href="../../st-stephen-nb/fr/index.html">St. Stephen</a> <a href="../../st-george-nb/fr/index.html">St. George</a> <a href="../../st-andrews-nb/fr/index.html">St. Andrews</a> <a href="../../blacks-harbour-nb/fr/index.html">Blacks Harbour</a></div></div>
+<div class="terr"><h3>Oromocto et région de Fredericton <span class="ph"><a href="tel:+15063633599">(506) 363-3599</a></span></h3><div class="towns"><a href="../../oromocto-nb/fr/index.html">Oromocto</a> <a href="../../new-maryland-nb/fr/index.html">New Maryland</a> <a href="../../fredericton-junction-nb/fr/index.html">Fredericton Junction</a> <a href="../../harvey-nb/fr/index.html">Harvey</a> <a href="../../burton-nb/fr/index.html">Burton</a></div></div>
+<div class="terr"><h3>Woodstock et le comté de Carleton <span class="ph"><a href="tel:+15063245735">(506) 324-5735</a></span></h3><div class="towns"><a href="../../woodstock-nb/fr/index.html">Woodstock</a> <a href="../../hartland-nb/fr/index.html">Hartland</a> <a href="../../florenceville-bristol-nb/fr/index.html">Florenceville-Bristol</a> <a href="../../centreville-nb/fr/index.html">Centreville</a> <a href="../../nackawic-nb/fr/index.html">Nackawic</a></div></div>
+<div class="terr"><h3>Grand-Sault et le comté de Victoria <span class="ph"><a href="tel:+15063245735">(506) 324-5735</a></span></h3><div class="towns"><a href="../../grand-falls-nb/fr/index.html">Grand-Sault</a> <a href="../../perth-andover-nb/fr/index.html">Perth-Andover</a> <a href="../../plaster-rock-nb/fr/index.html">Plaster Rock</a> <a href="../../drummond-nb/fr/index.html">Drummond</a></div></div>
+<div class="terr"><h3>Edmundston et le Madawaska <span class="ph"><a href="tel:+15067353533">(506) 735-3533</a></span></h3><div class="towns"><a href="../../edmundston-nb/fr/index.html">Edmundston</a> <a href="../../saint-leonard-nb/fr/index.html">Saint-Léonard</a> <a href="../../saint-quentin-nb/fr/index.html">Saint-Quentin</a> <a href="../../saint-basile-nb/fr/index.html">Saint-Basile</a> <a href="../../clair-nb/fr/index.html">Clair</a></div></div>
+<div class="terr"><h3>Campbellton et le Restigouche <span class="ph"><a href="tel:+15065482566">(506) 548-2566</a></span></h3><div class="towns"><a href="../../campbellton-nb/fr/index.html">Campbellton</a> <a href="../../dalhousie-nb/fr/index.html">Dalhousie</a> <a href="../../atholville-nb/fr/index.html">Atholville</a> <a href="../../eel-river-crossing-nb/fr/index.html">Pointe-à-la-Croix</a></div></div>
+<div class="terr"><h3>Bathurst et la Baie-des-Chaleurs <span class="ph"><a href="tel:+15065482566">(506) 548-2566</a></span></h3><div class="towns"><a href="../../bathurst-nb/fr/index.html">Bathurst</a> <a href="../../beresford-nb/fr/index.html">Beresford</a> <a href="../../petit-rocher-nb/fr/index.html">Petit-Rocher</a> <a href="../../nigadoo-nb/fr/index.html">Nigadoo</a></div></div>
+<div class="terr"><h3>Péninsule acadienne <span class="ph"><a href="tel:+15067275871">(506) 727-5871</a></span></h3><div class="towns"><a href="../../caraquet-nb/fr/index.html">Caraquet</a> <a href="../../shippagan-nb/fr/index.html">Shippagan</a> <a href="../../tracadie-nb/fr/index.html">Tracadie-Sheila</a> <a href="../../lameque-nb/fr/index.html">Lamèque</a> <a href="../../paquetville-nb/fr/index.html">Paquetville</a></div></div>
+<div class="terr"><h3>Miramichi <span class="ph"><a href="tel:+15066247096">(506) 624-7096</a></span></h3><div class="towns"><a href="../../miramichi-nb/fr/index.html">Miramichi</a> <a href="../../rogersville-nb/fr/index.html">Rogersville</a> <a href="../../blackville-nb/fr/index.html">Blackville</a> <a href="../../doaktown-nb/fr/index.html">Doaktown</a> <a href="../../neguac-nb/fr/index.html">Neguac</a></div></div>
+<div class="terr"><h3>Comté de Kent <span class="ph"><a href="tel:+15067439100">(506) 743-9100</a></span></h3><div class="towns"><a href="../../richibucto-nb/fr/index.html">Richibucto</a> <a href="../../rexton-nb/fr/index.html">Rexton</a> <a href="../../bouctouche-nb/fr/index.html">Bouctouche</a> <a href="../../saint-louis-de-kent-nb/fr/index.html">Saint-Louis-de-Kent</a> <a href="../../saint-antoine-nb/fr/index.html">Saint-Antoine</a></div></div>
+<div class="terr"><h3>Minto, Chipman et Grand Lac <span class="ph"><a href="tel:+15064852999">(506) 485-2999</a></span></h3><div class="towns"><a href="../../minto-nb/fr/index.html">Minto</a> <a href="../../chipman-nb/fr/index.html">Chipman</a> <a href="../../gagetown-nb/fr/index.html">Gagetown</a> <a href="../../cambridge-narrows-nb/fr/index.html">Cambridge-Narrows</a></div></div><p class="note">AcreageSeptic est un service de référence indépendant.</p></main><footer class="foot"><a href="../../privacy/index.html">Confidentialité</a> · <a href="../../terms/index.html">Conditions</a></footer><script defer="" src="../../track.js"></script></body></html>

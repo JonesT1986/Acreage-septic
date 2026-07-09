@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://acreageseptic.ca/sitemap.xml
+Sitemap: https://www.acreageseptic.ca/sitemap.xml

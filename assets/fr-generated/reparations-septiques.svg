@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Réparations septiques">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052e16"/><stop offset="0.55" stop-color="#166534"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#020617" flood-opacity="0.24"/></filter>
+  </defs>
+  <rect width="1200" height="675" rx="36" fill="#f0fdf4"/>
+  <rect x="42" y="42" width="1116" height="591" rx="34" fill="url(#g)" filter="url(#s)"/>
+  <circle cx="1010" cy="110" r="150" fill="#ffffff" opacity="0.12"/>
+  <circle cx="160" cy="570" r="115" fill="#ffffff" opacity="0.10"/>
+  <text x="92" y="126" fill="#bbf7d0" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="800">AcreageSeptic.ca</text>
+  <text x="92" y="315" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="900" letter-spacing="-2">Réparations septiques</text>
+  <text x="94" y="395" fill="#dcfce7" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Décrivez le problème et confirmez si les réparations sont offertes.</text>
+  <rect x="92" y="475" width="360" height="72" rx="36" fill="#ffffff"/>
+  <text x="132" y="521" fill="#166534" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900">Confirmer par téléphone</text>
+</svg>

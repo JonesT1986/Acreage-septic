@@ -1,0 +1,40 @@
+AcreageSeptic V21 Update Report
+
+Included in this package:
+- Added branded septic guide images to /images/septic-guides/
+- Added a featured educational septic article to the homepage
+- Added a localized useful septic article to each province landing page:
+  - British Columbia
+  - Alberta
+  - Saskatchewan
+  - Manitoba
+  - Ontario
+  - Quebec
+  - New Brunswick
+  - Nova Scotia
+  - Prince Edward Island
+  - Newfoundland and Labrador
+- Added a homepage visual guide gallery using all branded guide images
+- Added responsive educational guide styling in /assets/education-guides.css
+- Added image alt text, lazy loading, and descriptive filenames
+- Added OG/Twitter image metadata to updated pages
+- Added Article schema JSON-LD to updated pages
+- Preserved the existing site structure and service area content
+
+Main new files:
+- assets/education-guides.css
+- images/septic-guides/*.webp
+- V21-MEDIA-ARTICLE-UPDATE-REPORT.txt
+
+Updated pages:
+- /index.html
+- /british-columbia/index.html
+- /alberta/index.html
+- /saskatchewan/index.html
+- /manitoba/index.html
+- /ontario/index.html
+- /quebec/index.html
+- /new-brunswick/index.html
+- /nova-scotia/index.html
+- /prince-edward-island/index.html
+- /newfoundland-labrador/index.html
