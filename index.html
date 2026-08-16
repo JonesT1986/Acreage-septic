@@ -212,6 +212,27 @@ body.file-mode .file-open-note{display:block}
 .as11-langbar,.as11-contactbar,.as15-langbar,.as15-contactbar{max-width:1120px;margin:12px auto 0;padding:0 18px;font-family:inherit;display:flex;justify-content:flex-end;gap:10px}.as11-langbar a,.as11-contactbar a,.as15-langbar a,.as15-contactbar a{display:inline-flex;align-items:center;gap:8px;border:1px solid #bbf7d0;background:#fff;color:#166534;border-radius:999px;padding:8px 13px;text-decoration:none;font-weight:900;box-shadow:0 8px 18px rgba(15,23,42,.06)}.as11-langbar a span,.as15-langbar a span{display:inline-grid;place-items:center;width:25px;height:25px;border-radius:999px;background:#16a34a;color:#fff;font-size:.78rem}.as11-contactbar,.as15-contactbar{justify-content:center;margin-bottom:10px}.as11-contactbar a,.as15-contactbar a{background:#f0fdf4}.as11-footer-email,.as15-footer-email{margin-top:12px}.as11-footer-email a,.as15-footer-email a{color:#16a34a;font-weight:900;text-decoration:none}
 .as15-contractor-cta{max-width:1120px;margin:34px auto;padding:0 18px;font-family:inherit}.as15-contractor-card{position:relative;overflow:hidden;border:1px solid #bbf7d0;border-radius:28px;background:linear-gradient(135deg,#052e16 0%,#166534 54%,#16a34a 100%);color:#fff;padding:30px;box-shadow:0 22px 54px rgba(15,23,42,.18)}.as15-contractor-card:after{content:"";position:absolute;right:-70px;top:-70px;width:210px;height:210px;border-radius:999px;background:rgba(255,255,255,.12)}.as15-contractor-kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 12px;font-weight:900;font-size:.86rem}.as15-contractor-card h2{margin:14px 0 8px;color:#dcfce7;font-size:clamp(2rem,4vw,3.35rem);line-height:1.02;letter-spacing:-.04em}.as15-contractor-card p{max-width:760px;margin:0 0 18px;color:#f0fdf4;font-size:1.04rem;line-height:1.6}.as15-contractor-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}.as15-contractor-actions a{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 18px;text-decoration:none;font-weight:900}.as15-contractor-actions a:first-child{background:#fff;color:#166534}.as15-contractor-actions a:last-child{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}.as15-contractor-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.as15-contractor-points div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:13px;font-weight:800;color:#ecfdf5}@media(max-width:760px){.as11-langbar,.as15-langbar{justify-content:flex-start}.as11-langbar,.as11-contactbar,.as15-langbar,.as15-contactbar,.as15-contractor-cta{padding:0 14px}.as15-contractor-card{padding:23px;border-radius:23px}.as15-contractor-points{grid-template-columns:1fr}.as15-contractor-actions a{width:100%}}
 </style>
+<style id="lf-leadform-css">
+.leadform{background:var(--panel)}
+.leadform .lf-card{max-width:640px;margin:0 auto;background:var(--field);border:1px solid var(--line);border-top:4px solid var(--amber);border-radius:14px;padding:26px 28px}
+.leadform .lf-row{display:flex;gap:14px;flex-wrap:wrap}
+.leadform .lf-field{flex:1;min-width:180px;margin-bottom:14px}
+.leadform label{display:block;font-weight:700;font-size:14px;color:var(--pine);margin-bottom:5px;text-transform:none;letter-spacing:normal}
+.leadform label .lf-opt{font-weight:400;color:var(--soil-soft);font-size:12.5px}
+.leadform input,.leadform select,.leadform textarea{width:100%;padding:11px 13px;border:2px solid var(--line);border-radius:9px;font:inherit;background:#fff;color:var(--soil)}
+.leadform input:focus,.leadform select:focus,.leadform textarea:focus{outline:none;border-color:var(--pine);box-shadow:0 0 0 3px rgba(35,68,52,.12)}
+.leadform textarea{min-height:80px;resize:vertical}
+.leadform .lf-helper{font-size:13px;color:var(--soil-soft);margin:-8px 0 14px}
+.leadform .lf-disclosure{font-size:13px;color:#55524A;line-height:1.5;background:#fff;border-left:3px solid var(--pine);border-radius:8px;padding:12px 14px;margin:6px 0 18px}
+.leadform .lf-lang{display:flex;justify-content:flex-end;gap:6px;margin-bottom:14px}
+.leadform .lf-lang button{font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:99px;border:1.5px solid var(--pine);background:#fff;color:var(--pine);cursor:pointer}
+.leadform .lf-lang button.active{background:var(--pine);color:#fff}
+.leadform .lf-submit{width:100%;border:none;cursor:pointer;font-family:Arial,sans-serif;text-align:center}
+.leadform .lf-status{margin-top:12px;font-size:14px;display:none}
+.leadform .lf-status.success{color:var(--pine);display:block}
+.leadform .lf-status.error{color:#b3261e;display:block}
+@media(max-width:640px){.leadform .lf-row{flex-direction:column;gap:0}.leadform .lf-card{padding:22px 18px}}
+</style>
 </head>
 <body>
 <div class="as15-contactbar" data-as15="v15"><a href="mailto:info@acreageseptic.ca">Contractor updates and questions: info@acreageseptic.ca</a></div>
@@ -266,6 +287,53 @@ body.file-mode .file-open-note{display:block}
 <p class="badge-note">Pick your area below and you'll reach the operator who works those grid roads.</p>
 </div>
 </aside>
+</div>
+</section>
+<section class="leadform" id="request-service">
+<div class="wrap">
+<p class="eyebrow">Request service</p>
+<h2>Tell us about your septic job</h2>
+<p class="sub">Fill in what you can — name, phone or email, and the type of job are all we really need to connect you with a local operator. Everything else is optional.</p>
+<div class="lf-card">
+<div class="lf-lang">
+<button type="button" class="active" id="lf-lang-en" onclick="lfSetLang('en')">EN</button>
+<button type="button" id="lf-lang-fr" onclick="lfSetLang('fr')">FR</button>
+</div>
+<form id="lf-form" action="YOUR_FORM_ENDPOINT_HERE" method="POST">
+<input type="hidden" name="language" id="lf-language-field" value="en"/>
+<input type="hidden" name="site" value="AcreageSeptic"/>
+<div class="lf-row">
+<div class="lf-field"><label for="lf-name" id="lf-label-name">Full name</label><input autocomplete="name" id="lf-name" name="name" required type="text"/></div>
+<div class="lf-field"><label for="lf-jobtype" id="lf-label-jobtype">Type of job</label>
+<select id="lf-jobtype" name="job_type" required>
+<option disabled id="lf-jobtype-placeholder" selected value="">Select one</option>
+<option data-en="Septic / holding-tank pumping" data-fr="Pompage (fosse septique / réservoir de rétention)" value="Pumping">Septic / holding-tank pumping</option>
+<option data-en="Inspection" data-fr="Inspection" value="Inspection">Inspection</option>
+<option data-en="Repair" data-fr="Réparation" value="Repair">Repair</option>
+<option data-en="Installation / replacement" data-fr="Installation / remplacement" value="Installation">Installation / replacement</option>
+<option data-en="Not sure yet" data-fr="Pas certain encore" value="Not sure">Not sure yet</option>
+</select></div>
+</div>
+<div class="lf-row">
+<div class="lf-field"><label for="lf-phone" id="lf-label-phone">Phone</label><input autocomplete="tel" id="lf-phone" name="phone" type="tel"/></div>
+<div class="lf-field"><label for="lf-email" id="lf-label-email">Email</label><input autocomplete="email" id="lf-email" name="email" type="email"/></div>
+</div>
+<p class="lf-helper" id="lf-contact-helper">Please provide at least a phone number or an email so an operator can reach you.</p>
+<div class="lf-field"><label for="lf-town" id="lf-label-town">Property location / nearest town <span class="lf-opt" id="lf-optional-town">(optional)</span></label><input id="lf-town" name="property_location" placeholder="e.g. Chénéville, QC" type="text"/></div>
+<div class="lf-field"><label for="lf-timeline" id="lf-label-timeline">Timeline <span class="lf-opt" id="lf-optional-timeline">(optional)</span></label>
+<select id="lf-timeline" name="timeline">
+<option id="lf-timeline-placeholder" value="">Select one</option>
+<option data-en="ASAP / urgent" data-fr="Urgent / dès que possible" value="ASAP">ASAP / urgent</option>
+<option data-en="Within a few weeks" data-fr="D'ici quelques semaines" value="Few weeks">Within a few weeks</option>
+<option data-en="Sometime this year" data-fr="Quelque part cette année" value="This year">Sometime this year</option>
+<option data-en="Just researching for now" data-fr="Je me renseigne pour l'instant" value="Researching">Just researching for now</option>
+</select></div>
+<div class="lf-field"><label for="lf-details" id="lf-label-details">Additional details <span class="lf-opt" id="lf-optional-details">(optional)</span></label><textarea id="lf-details" name="details" placeholder="Tank size, symptoms, access notes, permit status — anything that helps an operator prepare a quote."></textarea></div>
+<div class="lf-disclosure" id="lf-disclosure">AcreageSeptic.ca is a free local-referral service. We don't charge you or the operator for this — we simply pass your request to a local, independent operator in your area so they can contact you directly and prepare a quote. You'll deal with and pay the operator directly; we're not involved in the job itself.</div>
+<button class="cta lf-submit" id="lf-submit-btn" type="submit">Send my request</button>
+<div class="lf-status" id="lf-status"></div>
+</form>
+</div>
 </div>
 </section>
 <section class="svc">
@@ -398,5 +466,140 @@ body.file-mode .file-open-note{display:block}
     </div>
 </div>
 </footer>
+<script>
+(function () {
+  var translations = {
+    en: {
+      subtitle: 'Fill in what you can — name, phone or email, and the type of job are all we really need to connect you with a local operator. Everything else is optional.',
+      labelName: 'Full name',
+      labelJobType: 'Type of job',
+      jobTypePlaceholder: 'Select one',
+      labelPhone: 'Phone',
+      labelEmail: 'Email',
+      contactHelper: 'Please provide at least a phone number or an email so an operator can reach you.',
+      labelTown: 'Property location / nearest town',
+      optionalTown: '(optional)',
+      townPlaceholder: 'e.g. Chénéville, QC',
+      labelTimeline: 'Timeline',
+      optionalTimeline: '(optional)',
+      timelinePlaceholder: 'Select one',
+      labelDetails: 'Additional details',
+      optionalDetails: '(optional)',
+      detailsPlaceholder: 'Tank size, symptoms, access notes, permit status — anything that helps an operator prepare a quote.',
+      disclosure: "AcreageSeptic.ca is a free local-referral service. We don't charge you or the operator for this — we simply pass your request to a local, independent operator in your area so they can contact you directly and prepare a quote. You'll deal with and pay the operator directly; we're not involved in the job itself.",
+      submit: 'Send my request',
+      sending: 'Sending...',
+      errorContact: 'Please provide at least a phone number or an email address.',
+      success: "Thanks — we've got your request and will pass it to a local operator shortly.",
+      errorGeneric: 'Something went wrong sending your request. Please try again, or email info@acreageseptic.ca directly.'
+    },
+    fr: {
+      subtitle: "Remplissez ce que vous pouvez — le nom, un téléphone ou courriel, et le type de travaux sont tout ce dont nous avons vraiment besoin pour vous mettre en contact avec un entrepreneur local. Le reste est optionnel.",
+      labelName: 'Nom complet',
+      labelJobType: 'Type de travaux',
+      jobTypePlaceholder: 'Choisir une option',
+      labelPhone: 'Téléphone',
+      labelEmail: 'Courriel',
+      contactHelper: "Veuillez fournir au moins un numéro de téléphone ou un courriel pour qu'un entrepreneur puisse vous joindre.",
+      labelTown: 'Emplacement de la propriété / municipalité la plus proche',
+      optionalTown: '(optionnel)',
+      townPlaceholder: 'ex. Chénéville, QC',
+      labelTimeline: 'Échéancier',
+      optionalTimeline: '(optionnel)',
+      timelinePlaceholder: 'Choisir une option',
+      labelDetails: 'Détails supplémentaires',
+      optionalDetails: '(optionnel)',
+      detailsPlaceholder: "Taille du réservoir, symptômes, accès au terrain, statut du permis — tout ce qui peut aider un entrepreneur à préparer une soumission.",
+      disclosure: "AcreageSeptic.ca est un service de référencement local gratuit. Ce n'est facturé ni à vous ni à l'entrepreneur — nous transmettons simplement votre demande à un entrepreneur local et indépendant dans votre secteur, afin qu'il communique directement avec vous pour préparer une soumission. Vous transigez et payez directement avec l'entrepreneur; nous ne sommes pas impliqués dans les travaux eux-mêmes.",
+      submit: 'Envoyer ma demande',
+      sending: 'Envoi en cours...',
+      errorContact: 'Veuillez fournir au moins un numéro de téléphone ou un courriel.',
+      success: 'Merci — nous avons bien reçu votre demande et la transmettrons sous peu à un entrepreneur local.',
+      errorGeneric: "Une erreur s'est produite lors de l'envoi. Veuillez réessayer, ou écrire directement à info@acreageseptic.ca."
+    }
+  };
+
+  var currentLang = 'en';
+  var form = document.getElementById('lf-form');
+  if (!form) return;
+  var statusEl = document.getElementById('lf-status');
+  var btn = document.getElementById('lf-submit-btn');
+  var langField = document.getElementById('lf-language-field');
+
+  window.lfSetLang = function (lang) {
+    currentLang = lang;
+    var t = translations[lang];
+
+    document.getElementById('lf-label-name').firstChild.textContent = t.labelName + ' ';
+    document.getElementById('lf-label-jobtype').firstChild.textContent = t.labelJobType + ' ';
+    document.getElementById('lf-jobtype-placeholder').textContent = t.jobTypePlaceholder;
+    document.getElementById('lf-label-phone').textContent = t.labelPhone;
+    document.getElementById('lf-label-email').textContent = t.labelEmail;
+    document.getElementById('lf-contact-helper').textContent = t.contactHelper;
+    document.getElementById('lf-label-town').firstChild.textContent = t.labelTown + ' ';
+    document.getElementById('lf-optional-town').textContent = t.optionalTown;
+    document.getElementById('lf-town').setAttribute('placeholder', t.townPlaceholder);
+    document.getElementById('lf-label-timeline').firstChild.textContent = t.labelTimeline + ' ';
+    document.getElementById('lf-optional-timeline').textContent = t.optionalTimeline;
+    document.getElementById('lf-timeline-placeholder').textContent = t.timelinePlaceholder;
+    document.getElementById('lf-label-details').firstChild.textContent = t.labelDetails + ' ';
+    document.getElementById('lf-optional-details').textContent = t.optionalDetails;
+    document.getElementById('lf-details').setAttribute('placeholder', t.detailsPlaceholder);
+    document.getElementById('lf-disclosure').textContent = t.disclosure;
+    document.getElementById('lf-submit-btn').textContent = t.submit;
+
+    document.querySelectorAll('#lf-jobtype option[data-' + lang + ']').forEach(function (opt) {
+      opt.textContent = opt.getAttribute('data-' + lang);
+    });
+    document.querySelectorAll('#lf-timeline option[data-' + lang + ']').forEach(function (opt) {
+      opt.textContent = opt.getAttribute('data-' + lang);
+    });
+
+    langField.value = lang;
+    document.getElementById('lf-lang-en').classList.toggle('active', lang === 'en');
+    document.getElementById('lf-lang-fr').classList.toggle('active', lang === 'fr');
+    statusEl.className = 'lf-status';
+    statusEl.textContent = '';
+  };
+
+  form.addEventListener('submit', function (e) {
+    var t = translations[currentLang];
+    var phone = form.querySelector('#lf-phone').value.trim();
+    var email = form.querySelector('#lf-email').value.trim();
+
+    if (!phone && !email) {
+      e.preventDefault();
+      statusEl.textContent = t.errorContact;
+      statusEl.className = 'lf-status error';
+      return;
+    }
+
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = t.sending;
+
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    }).then(function (response) {
+      if (response.ok) {
+        statusEl.textContent = t.success;
+        statusEl.className = 'lf-status success';
+        form.reset();
+        lfSetLang(currentLang);
+      } else {
+        throw new Error('Submit failed');
+      }
+    }).catch(function () {
+      statusEl.textContent = t.errorGeneric;
+      statusEl.className = 'lf-status error';
+    }).finally(function () {
+      btn.disabled = false;
+      btn.textContent = t.submit;
+    });
+  });
+})();
+</script>
 </body>
 </html>
