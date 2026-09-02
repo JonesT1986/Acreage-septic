@@ -66,6 +66,245 @@
 </svg></a><div class="head-actions"><span class="langtog"><a href="/fr/princeville-qc/en/index.html">EN</a><a class="on">FR</a></span><a class="head-call" href="tel:+18662044777"><small>Contact local</small><b>(866) 204-4777</b></a></div></div></header><div class="stripe"></div>
 <section class="site-search" data-town-search=""><div class="search-wrap"><form class="site-search-form" role="search"><label class="site-search-label" for="town-search-input">Trouver votre localité</label><input aria-label="Rechercher for a town" autocomplete="off" class="site-search-input" id="town-search-input" placeholder="Type a town or community" type="search"/><button class="site-search-button" type="submit">Rechercher</button></form><div class="site-search-results" role="listbox"></div></div></section>
 <section class="hero"><div class="wrap"><div><nav class="crumb"><a href="/fr/">Accueil</a> › <a href="/fr/quebec/index.html">Québec</a> › Princeville</nav><h1>Vidange de fosse septique à <em>Princeville, QC</em></h1><p class="lede">Utilisez cette page pour joindre l’opérateur inscrit pour Princeville et les propriétés rurales voisines. Confirmez le service précis, la zone desservie, le délai et le prix directement avec l’opérateur.</p><ul class="trust"><li><span class="tick">✓</span>Contact local inscrit</li><li><span class="tick">✓</span>Disponibilité à confirmer</li><li><span class="tick">✓</span>Zone desservie à confirmer</li><li><span class="tick">✓</span>Prix actuel à confirmer</li></ul></div><aside class="badge"><div class="badge-head">Contact septique local</div><div class="badge-body"><small>Appelez maintenant</small><a class="badge-num" href="tel:+18662044777">(866) 204-4777</a><a class="cta" href="tel:+18662044777">☎ Appeler</a><p class="badge-note">Donnez votre emplacement et décrivez le service recherché.</p></div></aside></div></section>
+<!-- ============================================================================
+     Acreage Septic — bloc « Get connected » (as16, v2-fr)
+
+     French counterpart of _snippets/lead-form.block.html. Same Formspree
+     endpoint, same field NAMES (name/phone/email/message/subject are Formspree
+     special fields and must keep their English spellings); only the visible
+     copy is translated.
+
+     Wording is taken from the site's own previous French form where one
+     existed, so terminology stays consistent: "entrepreneur" for operator,
+     "courriel", "soumission", "vidange", "fosse septique".
+
+     Two extra hidden fields versus the English block:
+       language = fr                      -> segments FR leads in exports
+       subject  = "... (FR)"              -> visible at a glance in the inbox
+
+     Swap-time tokens:
+       quebec-arthabaska-and-area  -> that page's cluster slug (twice)
+       +18662044777        -> that page's own tel value
+       (866) 204-4777       -> that page's own display number
+============================================================================ -->
+<style id="as16-getconnected-css">
+.as16-getconnected{max-width:1120px;margin:34px auto;padding:0 18px;font-family:inherit}
+.as16-gc-card{border:1px solid #dcd8cc;border-top:6px solid #234434;border-radius:18px;background:#fff;padding:28px;box-shadow:0 12px 28px rgba(24,48,31,.10)}
+.as16-gc-kicker{display:inline-flex;align-items:center;gap:8px;background:#e5ece3;border:1px solid #dcd8cc;border-radius:999px;padding:7px 12px;font-weight:800;font-size:.86rem;color:#234434}
+.as16-gc-card h2{margin:14px 0 8px;color:#234434;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.12;letter-spacing:-.01em}
+.as16-gc-sub{max-width:720px;margin:0 0 6px;color:#33312b;font-size:1.02rem;line-height:1.6}
+.as16-gc-disclosure{max-width:720px;margin:0 0 20px;color:#6b675c;font-size:.92rem;line-height:1.55}
+.as16-gc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.as16-gc-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.as16-gc-field.as16-gc-full{grid-column:1/-1}
+.as16-gc-field label{font-weight:800;color:#234434;font-size:.95rem}
+.as16-gc-field .as16-gc-opt{font-weight:600;color:#6b675c}
+.as16-gc-field input,.as16-gc-field select,.as16-gc-field textarea{width:100%;min-width:0;box-sizing:border-box;border:2px solid #dcd8cc;border-radius:9px;padding:11px 13px;font:inherit;background:#fff;color:#33312b}
+.as16-gc-field textarea{min-height:132px;resize:vertical}
+.as16-gc-field input:focus,.as16-gc-field select:focus,.as16-gc-field textarea:focus{border-color:#234434;outline:3px solid rgba(239,169,41,.35);outline-offset:1px}
+.as16-gc-field input:invalid:not(:placeholder-shown):not(:focus){border-color:#a33}
+.as16-gc-legend{margin:22px 0 2px;padding-top:18px;border-top:1px solid #eeeae0;font-weight:800;color:#234434;font-size:.95rem}
+.as16-gc-legend-sub{margin:2px 0 14px;color:#6b675c;font-size:.9rem;line-height:1.5}
+.as16-gc-hint{margin:14px 0 0;color:#6b675c;font-size:.9rem}
+.as16-gc-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:18px}
+.as16-gc-actions button{border:0;border-radius:9px;background:#efa929;color:#5a3e07;font-weight:800;font-size:1rem;padding:14px 24px;cursor:pointer;font-family:inherit}
+.as16-gc-actions button:hover{background:#e39d1c}
+.as16-gc-actions button:focus-visible{outline:3px solid rgba(35,68,52,.45);outline-offset:2px}
+.as16-gc-privacy{color:#6b675c;font-size:.88rem}
+.as16-gc-privacy a{color:#234434}
+.as16-gc-pot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.as16-gc-alt{margin:18px 0 0;padding-top:16px;border-top:1px solid #eeeae0;color:#6b675c;font-size:.94rem;line-height:1.55}
+.as16-gc-alt a{color:#234434;font-weight:800}
+.as16-gc-status{margin:14px 0 0;font-size:.98rem;line-height:1.55;display:none}
+.as16-gc-status.is-ok{display:block;color:#234434;font-weight:800}
+.as16-gc-status.is-err{display:block;color:#a33;font-weight:700}
+@media(max-width:760px){.as16-getconnected{padding:0 14px}.as16-gc-card{padding:22px;border-radius:15px}.as16-gc-grid{grid-template-columns:1fr}.as16-gc-actions button{width:100%}}
+</style>
+
+<section class="as16-getconnected" id="get-connected" data-as16="v2-fr" aria-labelledby="as16-gc-heading">
+  <div class="as16-gc-card">
+    <div class="as16-gc-kicker">Entrepreneurs septiques locaux</div>
+    <h2 id="as16-gc-heading">Trouvez un entrepreneur septique près de chez vous</h2>
+    <p class="as16-gc-sub">Parlez-nous de votre projet et nous vous mettrons en contact avec un entrepreneur local de votre secteur.</p>
+    <p class="as16-gc-disclosure">Acreage Septic est un service de r&eacute;f&eacute;rencement &mdash; nous vous mettons en contact avec des entrepreneurs locaux, sans frais pour vous.</p>
+
+    <form class="as16-gc-form" action="https://formspree.io/f/mnpaeonw" method="POST">
+      <div class="as16-gc-grid">
+
+        <div class="as16-gc-field as16-gc-full">
+          <label for="as16-gc-name">Nom complet</label>
+          <input type="text" id="as16-gc-name" name="name" autocomplete="name" maxlength="100" placeholder="Pr&eacute;nom et nom" required>
+        </div>
+
+        <div class="as16-gc-field">
+          <label for="as16-gc-phone">T&eacute;l&eacute;phone</label>
+          <input type="tel" id="as16-gc-phone" name="phone" autocomplete="tel" maxlength="30" placeholder="(000) 000-0000">
+        </div>
+
+        <div class="as16-gc-field">
+          <label for="as16-gc-email">Courriel</label>
+          <input type="email" id="as16-gc-email" name="email" autocomplete="email" maxlength="150" placeholder="vous@exemple.com">
+        </div>
+
+      </div>
+
+      <p class="as16-gc-legend">O&ugrave; se trouve la propri&eacute;t&eacute;?</p>
+      <p class="as16-gc-legend-sub">Plus c&rsquo;est pr&eacute;cis, plus vite un entrepreneur pourra vous dire s&rsquo;il dessert votre secteur et ce que co&ucirc;te le d&eacute;placement.</p>
+
+      <div class="as16-gc-grid">
+
+        <div class="as16-gc-field as16-gc-full">
+          <label for="as16-gc-address">Adresse, ou l&rsquo;intersection la plus proche</label>
+          <input type="text" id="as16-gc-address" name="address" autocomplete="street-address" maxlength="200" placeholder="ex. 1424, route 105, ou le coin du ch. Blackburn et de la route 366" required>
+        </div>
+
+        <div class="as16-gc-field">
+          <label for="as16-gc-town">Municipalit&eacute; ou secteur</label>
+          <input type="text" id="as16-gc-town" name="town" autocomplete="address-level2" maxlength="120" placeholder="Municipalit&eacute;" required>
+        </div>
+
+        <div class="as16-gc-field">
+          <label for="as16-gc-property">Type de propri&eacute;t&eacute; <span class="as16-gc-opt">(optionnel)</span></label>
+          <select id="as16-gc-property" name="property_type">
+            <option value="">Choisir une option</option>
+            <option value="Year-round home">R&eacute;sidence permanente</option>
+            <option value="Cottage / seasonal">Chalet / saisonnier</option>
+            <option value="Farm / acreage">Ferme / grand terrain</option>
+            <option value="Commercial">Commercial</option>
+            <option value="Vacant land / new build">Terrain vacant / nouvelle construction</option>
+          </select>
+        </div>
+
+      </div>
+
+      <p class="as16-gc-legend">De quels travaux avez-vous besoin?</p>
+      <p class="as16-gc-legend-sub">Remplissez-en le plus possible. Chaque d&eacute;tail ajout&eacute;, c&rsquo;est un appel de moins avant d&rsquo;obtenir une soumission.</p>
+
+      <div class="as16-gc-grid">
+
+        <div class="as16-gc-field">
+          <label for="as16-gc-service">Type de travaux</label>
+          <select id="as16-gc-service" name="service" required>
+            <option value="">Choisir une option</option>
+            <option value="Pumping">Pompage (fosse septique / r&eacute;servoir de r&eacute;tention)</option>
+            <option value="Inspection">Inspection</option>
+            <option value="Repair">R&eacute;paration</option>
+            <option value="Installation">Installation / remplacement</option>
+            <option value="Emergency">Urgence &mdash; refoulement en cours</option>
+            <option value="Not sure">Pas certain encore</option>
+          </select>
+        </div>
+
+        <div class="as16-gc-field">
+          <label for="as16-gc-timeline">&Eacute;ch&eacute;ancier <span class="as16-gc-opt">(optionnel)</span></label>
+          <select id="as16-gc-timeline" name="timeline">
+            <option value="">Choisir une option</option>
+            <option value="ASAP">Urgent / d&egrave;s que possible</option>
+            <option value="Few weeks">D&rsquo;ici quelques semaines</option>
+            <option value="This year">Quelque part cette ann&eacute;e</option>
+            <option value="Researching">Je compare les prix</option>
+          </select>
+        </div>
+
+        <div class="as16-gc-field as16-gc-full">
+          <label for="as16-gc-message">D&eacute;tails sur les travaux <span class="as16-gc-opt">(optionnel, mais plus il y en a, mieux c&rsquo;est)</span></label>
+          <textarea id="as16-gc-message" name="message" maxlength="2000" placeholder="Utile &agrave; inclure : la taille et le type de fosse si vous les connaissez, la date de la derni&egrave;re vidange, les sympt&ocirc;mes observ&eacute;s, la distance entre la fosse et l&rsquo;endroit o&ugrave; un camion peut se garer, la largeur de la barri&egrave;re ou de l&rsquo;entr&eacute;e, si le couvercle est d&eacute;gag&eacute; ou enfoui, champ d&rsquo;&eacute;puration ou r&eacute;servoir de r&eacute;tention, le statut du permis pour une nouvelle installation, et les dates qui ne vous conviennent pas."></textarea>
+        </div>
+
+        <div class="as16-gc-field as16-gc-full">
+          <label for="as16-gc-besttime">Meilleur moment pour vous joindre <span class="as16-gc-opt">(optionnel)</span></label>
+          <input type="text" id="as16-gc-besttime" name="best_time" maxlength="120" placeholder="ex. en avant-midi la semaine, ou apr&egrave;s 17 h">
+        </div>
+
+      </div>
+
+      <p class="as16-gc-hint">Donnez-nous un num&eacute;ro de t&eacute;l&eacute;phone ou un courriel pour que l&rsquo;entrepreneur puisse vous joindre &mdash; l&rsquo;un ou l&rsquo;autre suffit.</p>
+
+      <!-- Per-area counter. Filled per page at swap time. -->
+      <input type="hidden" name="territory" value="quebec-arthabaska-and-area">
+      <!-- Segments French leads in Formspree exports. -->
+      <input type="hidden" name="language" value="fr">
+      <!-- Formspree special field: sets the notification email Subject header.
+           Kept in English, with (FR) so the language is obvious in the inbox. -->
+      <input type="hidden" name="subject" value="New lead &mdash; quebec-arthabaska-and-area (FR)">
+
+      <!-- Honeypot. Off-screen rather than type=hidden, so bots fill it. -->
+      <div class="as16-gc-pot" aria-hidden="true">
+        <label for="as16-gc-gotcha">Laissez ce champ vide</label>
+        <input type="text" id="as16-gc-gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="as16-gc-actions">
+        <button type="submit">Demander un rappel</button>
+        <span class="as16-gc-privacy">Nous transmettons vos coordonn&eacute;es &agrave; un entrepreneur local seulement. <a href="/fr/privacy/">Confidentialit&eacute;</a></span>
+      </div>
+
+      <!-- Secondary contact line. The phone is THIS page's own number. -->
+      <p class="as16-gc-alt">Vous pr&eacute;f&eacute;rez le courriel ou le t&eacute;l&eacute;phone? &Eacute;crivez &agrave; <a href="mailto:info@acreageseptic.ca">info@acreageseptic.ca</a> ou appelez le <a href="tel:+18662044777">(866) 204-4777</a> &mdash; nous vous r&eacute;pondrons le jour m&ecirc;me.</p>
+
+      <p class="as16-gc-status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<script id="as16-getconnected-js">
+/* Same two jobs as the English block: enforce "phone OR email", and submit over
+   fetch so the visitor never leaves the page. See lead-form.block.html for why
+   the fetch path matters (Formspree's /thanks redirect). */
+(function () {
+  var forms = document.querySelectorAll('.as16-gc-form');
+  Array.prototype.forEach.call(forms, function (form) {
+    var phone = form.querySelector('[name="phone"]');
+    var email = form.querySelector('[name="email"]');
+    var status = form.querySelector('.as16-gc-status');
+    var button = form.querySelector('button[type="submit"]');
+    if (!phone || !email) return;
+
+    var MSG = 'Veuillez fournir au moins un numéro de téléphone ou un courriel.';
+    function check() {
+      var ok = phone.value.trim() !== '' || email.value.trim() !== '';
+      phone.setCustomValidity(ok ? '' : MSG);
+      email.setCustomValidity(ok ? '' : MSG);
+      return ok;
+    }
+    phone.addEventListener('input', check);
+    email.addEventListener('input', check);
+
+    function say(kind, text) {
+      if (!status) return;
+      status.className = 'as16-gc-status is-' + kind;
+      status.textContent = text;
+    }
+
+    form.addEventListener('submit', function (e) {
+      if (!check()) { e.preventDefault(); form.reportValidity(); return; }
+      if (!window.fetch || !window.FormData) return;
+
+      e.preventDefault();
+      var original = button ? button.textContent : '';
+      if (button) { button.disabled = true; button.textContent = 'Envoi en cours...'; }
+      say('ok', '');
+
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function (r) {
+        if (!r.ok) throw new Error('http ' + r.status);
+        form.reset();
+        say('ok', 'Merci — nous avons bien reçu votre demande et la transmettrons sous peu à un entrepreneur local.');
+      }).catch(function () {
+        say('err', 'Une erreur s’est produite lors de l’envoi. Veuillez réessayer, ou écrire directement à info@acreageseptic.ca.');
+      }).then(function () {
+        if (button) { button.disabled = false; button.textContent = original; }
+      });
+    });
+
+    check();
+  });
+})();
+</script>
+<!-- ===================== fin du bloc as16 get-connected ===================== -->
 <section class="svc"><div class="wrap"><p class="eyebrow">Services à confirmer</p><h2>Demandez les services septiques près de Princeville</h2><p class="sub">Les capacités varient selon l’opérateur. Confirmez chaque service directement par téléphone.</p><div class="grid4"><div class="card"><div class="ic"><img alt="" class="service-icon-img" loading="lazy" src="/assets/services/pumping.png"/></div><h3>Vidange de fosse</h3><p>Confirmez la vidange de fosse septique ou de rétention à votre emplacement.</p><span class="price">Confirmer par téléphone</span></div><div class="card"><div class="ic"><img alt="Inspections septiques" class="service-icon-img" loading="lazy" src="/assets/fr-generated/inspections-septiques.svg"/></div><h3>Inspections</h3><p>Confirmez les inspections immobilières ou d’entretien.</p><span class="price">Confirmer par téléphone</span></div><div class="card"><div class="ic"><img alt="Réparations septiques" class="service-icon-img" loading="lazy" src="/assets/fr-generated/reparations-septiques.svg"/></div><h3>Réparations</h3><p>Décrivez le problème et demandez si les réparations sont offertes.</p><span class="price">Confirmer par téléphone</span></div><div class="card"><div class="ic"><img alt="" class="service-icon-img" loading="lazy" src="/assets/services/installations.png"/></div><h3>Nouvelles installations</h3><p>Confirmez la conception ou l’installation de systèmes neufs ou de remplacement.</p><span class="price">Confirmer par téléphone</span></div></div></div></section>
 <section class="steps"><div class="wrap"><p class="eyebrow">Fonctionnement</p><h2>De l’appel à la réservation</h2><div class="grid3"><div class="step"><span class="stepno">Étape 1</span><h3>Appelez ou envoyez un texto</h3><p>Donnez votre emplacement et décrivez le travail requis.</p></div><div class="step"><span class="stepno">Étape 2</span><h3>Confirmez le service et le prix</h3><p>Demandez si l’opérateur effectue le travail, se déplace chez vous et quel est le délai.</p></div><div class="step"><span class="stepno">Étape 3</span><h3>Réservez directement</h3><p>Réservez avec l’opérateur et confirmez les instructions d’accès.</p></div></div></div></section>
 <section class="area"><div class="wrap"><p class="eyebrow">Zone de service</p><h2>Communautés du même territoire</h2><p class="sub">Le numéro inscrit est associé à ce groupe de communautés. Confirmez les limites de déplacement par téléphone.</p><div class="chips"><a class="chip" href="/fr/victoriaville-qc/index.html">Victoriaville</a><a class="chip current" href="/fr/">Princeville</a><a class="chip" href="/fr/warwick-qc/index.html">Warwick</a><a class="chip" href="/fr/kingsey-falls-qc/index.html">Kingsey Falls</a><a class="chip" href="/fr/daveluyville-qc/index.html">Daveluyville</a></div><div class="service area-hub-card"><h3>Arthabaska et environs</h3><p>Cette page fait partie du territoire groupé « Arthabaska et environs ».</p><a href="/fr/service-areas/quebec-arthabaska-and-area/index.html">Voir toute la zone de service groupée</a></div></div></section>
@@ -91,4 +330,26 @@
 </section>
 <footer class="foot"><div class="wrap"><div><span class="foot-brand">AcreageSeptic.ca</span><br/>Princeville et environs, Québec</div><div style="text-align:right"><a href="/fr/quebec/index.html">Québec</a> · <a href="/fr/privacy/index.html">Confidentialité</a> · <a href="/fr/terms/index.html">Conditions</a></div></div></footer>
 <script defer="" src="/track.js"></script>
-  <script defer src="/_vercel/insights/script.js"></script></body></html>
+  <script defer src="/_vercel/insights/script.js"></script><!-- ============================================================================
+     Acreage Septic — barre d'appel mobile fixe (as16, v2-fr)
+
+     French counterpart of _snippets/sticky-call.block.html. Identical styles
+     and breakpoint; only the label is translated.
+
+     Swap-time tokens:
+       +18662044777   -> that page's own tel value
+       (866) 204-4777  -> that page's own display number
+============================================================================ -->
+<style id="as16-callbar-css">
+.as16-callbar{display:none}
+@media(max-width:820px){
+  .as16-callbar{position:fixed;bottom:0;left:0;right:0;z-index:50;display:block;background:#efa929;border-top:3px solid #234434;padding:12px 16px;text-align:center;box-shadow:0 -6px 18px rgba(24,48,31,.18)}
+  .as16-callbar a{display:block;font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-weight:800;font-size:22px;letter-spacing:.03em;color:#5a3e07;text-decoration:none;text-transform:uppercase}
+  body{padding-bottom:72px}
+}
+</style>
+<div class="as16-callbar" data-as16="v2-fr">
+  <a href="tel:+18662044777">&#9742; Appeler (866) 204-4777</a>
+</div>
+<!-- ===================== fin de la barre d'appel as16 ===================== -->
+</body></html>
