@@ -45,8 +45,10 @@ function Get-Territory([string]$rel) {
 
 # --- English page set ------------------------------------------------------
 # Legal pages are deliberately excluded: a lead form on Privacy/Terms is not
-# what "every English page" is reaching for, and it reads badly.
-$EXCLUDE = '^(privacy|terms)\\|\\(privacy|terms)\\'
+# what "every English page" is reaching for, and it reads badly. /thanks is the
+# post-submit confirmation page -- it already carries the number and must not
+# offer the form that just took the visitor there.
+$EXCLUDE = '^(privacy|terms|thanks)\\|\\(privacy|terms|thanks)\\'
 
 $all = Get-ChildItem $Root -Recurse -Filter index.html -File
 $pages = @()
