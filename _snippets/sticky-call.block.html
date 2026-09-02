@@ -1,0 +1,30 @@
+<!-- ============================================================================
+     Acreage Septic — sticky mobile tap-to-call bar (as16)
+
+     Phone-only by design: no email, no form link. It exists to catch the
+     "backing up right now" mobile visitor.
+
+     The site had .callbar CSS on the homepage but no element ever used it, so
+     this ships its own namespaced styles and works on any page type regardless
+     of which stylesheet that page loads.
+
+     Swap-time tokens:
+       __PAGE_TEL__   -> that page's own tel value, e.g. +18662044777
+       __PAGE_DISP__  -> that page's own display form, e.g. (866) 204-4777
+
+     Shown only under 820px, matching the breakpoint where the header's call
+     button is hidden. body gets bottom padding at the same breakpoint so the
+     bar cannot cover the footer's last line.
+============================================================================ -->
+<style id="as16-callbar-css">
+.as16-callbar{display:none}
+@media(max-width:820px){
+  .as16-callbar{position:fixed;bottom:0;left:0;right:0;z-index:50;display:block;background:#efa929;border-top:3px solid #234434;padding:12px 16px;text-align:center;box-shadow:0 -6px 18px rgba(24,48,31,.18)}
+  .as16-callbar a{display:block;font-family:'Arial Narrow','Helvetica Neue',system-ui,sans-serif;font-weight:800;font-size:22px;letter-spacing:.03em;color:#5a3e07;text-decoration:none;text-transform:uppercase}
+  body{padding-bottom:72px}
+}
+</style>
+<div class="as16-callbar" data-as16="v2">
+  <a href="tel:__PAGE_TEL__">&#9742; Call __PAGE_DISP__</a>
+</div>
+<!-- ===================== end as16 sticky call bar ===================== -->
