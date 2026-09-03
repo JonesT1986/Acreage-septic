@@ -1,0 +1,23 @@
+# Build-time tooling and source snippets. These are committed for history but
+# should not be served: they document the operator-number handling, the Les
+# Collines arrangement and the form wiring, and there is no reason for them to
+# be publicly fetchable.
+_transform/
+_snippets/
+_vapi/
+swap.ps1
+*.ps1
+*.bak
+
+# Editor / agent config
+.claude/
+
+# Large legacy standalone previews (~4.9 MB each), not routed pages
+AcreageSeptic-v17-Portable-Preview.html
+fr/AcreageSeptic-v17-Portable-Preview.html
+
+# Build reports and audit artifacts
+*-REPORT*.txt
+*-AUDIT*.json
+V*-QA*.json
+QA-REPORT.txt
