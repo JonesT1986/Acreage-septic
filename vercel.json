@@ -6,6 +6,16 @@
       "permanent": true
     },
     {
+      "source": "/fr/:slug([a-z0-9-]+-qc|quebec)/en/",
+      "destination": "/:slug/en/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:slug([a-z0-9-]+-qc|quebec)/en",
+      "destination": "/:slug/en/",
+      "permanent": true
+    },
+    {
       "source": "/fr/:slug([a-z0-9-]+-qc|quebec)/:rest*",
       "destination": "/:slug/",
       "permanent": true

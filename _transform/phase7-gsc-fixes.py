@@ -115,6 +115,8 @@ SLUG = "[a-z0-9-]+"
 redirects = [
     # Quebec: /fr/<town>/en/... -> /<town>/en/ and /fr/<town>/... -> /<town>/
     {"source": f"/fr/:slug({SLUG}-qc|quebec)/en/:rest*", "destination": "/:slug/en/", "permanent": True},
+    {"source": f"/fr/:slug({SLUG}-qc|quebec)/en/", "destination": "/:slug/en/", "permanent": True},
+    {"source": f"/fr/:slug({SLUG}-qc|quebec)/en", "destination": "/:slug/en/", "permanent": True},
     {"source": f"/fr/:slug({SLUG}-qc|quebec)/:rest*", "destination": "/:slug/", "permanent": True},
     {"source": f"/fr/:slug({SLUG}-qc|quebec)/", "destination": "/:slug/", "permanent": True},
     {"source": f"/fr/:slug({SLUG}-qc|quebec)", "destination": "/:slug/", "permanent": True},
