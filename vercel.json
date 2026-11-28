@@ -1,6 +1,66 @@
 {
   "redirects": [
     {
+      "source": "/fr/:slug([a-z0-9-]+-qc|quebec)/en/:rest*",
+      "destination": "/:slug/en/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:slug([a-z0-9-]+-qc|quebec)/:rest*",
+      "destination": "/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:slug([a-z0-9-]+-qc|quebec)",
+      "destination": "/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:slug([a-z0-9-]+-nb|new-brunswick)/:rest*",
+      "destination": "/:slug/fr/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:slug([a-z0-9-]+-nb|new-brunswick)",
+      "destination": "/:slug/fr/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/:slug([a-z0-9-]+)/fr/:rest*",
+      "destination": "/fr/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/septic-tank-installation/:rest*",
+      "destination": "/septic-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/septic-tank-installation",
+      "destination": "/septic-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/septic-tank-replacement/:rest*",
+      "destination": "/septic-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/septic-tank-replacement",
+      "destination": "/septic-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/saskatchewan-septic-regulations/:rest*",
+      "destination": "/saskatchewan/",
+      "permanent": true
+    },
+    {
+      "source": "/saskatchewan-septic-regulations",
+      "destination": "/saskatchewan/",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
@@ -8,6 +68,11 @@
     {
       "source": "/index.htm",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*/index.html",
+      "destination": "/:path*/",
       "permanent": true
     }
   ]
