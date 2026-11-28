@@ -116,18 +116,23 @@ redirects = [
     # Quebec: /fr/<town>/en/... -> /<town>/en/ and /fr/<town>/... -> /<town>/
     {"source": f"/fr/:slug({SLUG}-qc|quebec)/en/:rest*", "destination": "/:slug/en/", "permanent": True},
     {"source": f"/fr/:slug({SLUG}-qc|quebec)/:rest*", "destination": "/:slug/", "permanent": True},
+    {"source": f"/fr/:slug({SLUG}-qc|quebec)/", "destination": "/:slug/", "permanent": True},
     {"source": f"/fr/:slug({SLUG}-qc|quebec)", "destination": "/:slug/", "permanent": True},
     # New Brunswick: /fr/<town>/... -> /<town>/fr/
     {"source": f"/fr/:slug({SLUG}-nb|new-brunswick)/:rest*", "destination": "/:slug/fr/", "permanent": True},
+    {"source": f"/fr/:slug({SLUG}-nb|new-brunswick)/", "destination": "/:slug/fr/", "permanent": True},
     {"source": f"/fr/:slug({SLUG}-nb|new-brunswick)", "destination": "/:slug/fr/", "permanent": True},
     # Broken language-switch pattern on any other /fr/ copy: /fr/<town>/fr/... -> /<town>/fr/ if it exists, else /fr/<town>/
     {"source": f"/fr/:slug({SLUG})/fr/:rest*", "destination": "/fr/:slug/", "permanent": True},
     # Known 404s from Search Console
     {"source": "/septic-tank-installation/:rest*", "destination": "/septic-installation/", "permanent": True},
+    {"source": "/septic-tank-installation/", "destination": "/septic-installation/", "permanent": True},
     {"source": "/septic-tank-installation", "destination": "/septic-installation/", "permanent": True},
     {"source": "/septic-tank-replacement/:rest*", "destination": "/septic-installation/", "permanent": True},
+    {"source": "/septic-tank-replacement/", "destination": "/septic-installation/", "permanent": True},
     {"source": "/septic-tank-replacement", "destination": "/septic-installation/", "permanent": True},
     {"source": "/saskatchewan-septic-regulations/:rest*", "destination": "/saskatchewan/", "permanent": True},
+    {"source": "/saskatchewan-septic-regulations/", "destination": "/saskatchewan/", "permanent": True},
     {"source": "/saskatchewan-septic-regulations", "destination": "/saskatchewan/", "permanent": True},
     # .../index.html -> .../
     {"source": "/index.html", "destination": "/", "permanent": True},
